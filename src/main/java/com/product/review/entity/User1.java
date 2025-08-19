@@ -1,6 +1,6 @@
 package com.product.review.entity;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.util.Set;
 
 @Entity
