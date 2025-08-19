@@ -5,7 +5,7 @@ import java.util.List;
 import com.product.review.entity.Product;
 import lombok.Builder;
 
-import javax.validation.constraints.NotNull;
+import jakarta.validation.constraints.NotNull;
 @Builder
 public class FeedbackDTO {
     private int feedbackId;

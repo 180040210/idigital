@@ -14,7 +14,7 @@ import org.springframework.web.bind.annotation.*;
 
 import com.product.review.dto.ProductDTO;
 
-import javax.validation.Valid;
+import jakarta.validation.Valid;
 
 
 @RestController
